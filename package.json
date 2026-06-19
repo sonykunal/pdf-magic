@@ -1,0 +1,13 @@
+{
+  "name": "pdf-magic",
+  "private": true,
+  "scripts": {
+    "dev:web": "npm --prefix apps/web run dev",
+    "build:web": "npm --prefix apps/web run build",
+    "start:web": "npm --prefix apps/web run start",
+    "dev:api": "uvicorn backend.main:app --reload --host 127.0.0.1 --port 8000"
+  },
+  "workspaces": [
+    "apps/web"
+  ]
+}
